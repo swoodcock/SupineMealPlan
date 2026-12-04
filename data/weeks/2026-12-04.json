@@ -1,0 +1,942 @@
+{
+  "id": "2026-12-04",
+  "label": "Week of December 4, 2026",
+  "days": 7,
+  "fridgeDays": 4,
+  "intro": "Three options this week: Italian Tuscan comfort food, a Mexican plan with the least effort, and Korean BBQ bowls. Each one is a breakfast, two mains that swap between lunch and dinner, and a snack, all made in one prep day.",
+  "plans": [
+    {
+      "id": "A",
+      "name": "Italian Tuscan Comfort",
+      "cuisines": [
+        "italian"
+      ],
+      "blurb": "Tuscan chicken and lentils plus a beef marinara bowl over one pot of whole-wheat pasta, with pizza egg muffins for breakfast.",
+      "effort": {
+        "activeMin": 66,
+        "standingMin": 4,
+        "span": "about 2 hours, mostly waiting",
+        "level": 2
+      },
+      "appliances": [
+        "Instant Pot",
+        "Oven"
+      ],
+      "meals": {
+        "breakfast": "A-b",
+        "mains": [
+          "A-m1",
+          "A-m2"
+        ],
+        "snack": "A-s"
+      },
+      "pantry": [
+        "Salt & pepper",
+        "Italian herbs",
+        "Cooking spray"
+      ],
+      "recipes": [
+        {
+          "id": "A-b",
+          "slot": "breakfast",
+          "cuisine": "italian",
+          "name": "Pizza Egg Muffins + Pear",
+          "summary": "Oven egg muffins with spinach, pepper strips, parmesan and a spoon of marinara. Eat a pear alongside.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Wrap each in foil; microwave from frozen for 2 minutes.",
+          "components": [
+            {
+              "id": "bake",
+              "name": "Pizza egg muffins",
+              "role": "protein",
+              "base": 125,
+              "yield": 0.9,
+              "batchStep": 0.5,
+              "ing": {
+                "eggs": 500,
+                "egg-whites": 500,
+                "frozen-spinach": 300,
+                "pepper-onion-strips": 200,
+                "parmesan": 50,
+                "marinara": 150
+              }
+            },
+            {
+              "id": "pear",
+              "name": "Pear",
+              "role": "carb",
+              "base": 178,
+              "yield": 1,
+              "side": true,
+              "piece": 178,
+              "pieceName": "pear",
+              "maxScale": 1.4,
+              "ing": {
+                "pear": 100
+              }
+            }
+          ],
+          "steps": [
+            "Heat the oven to 180°C (350°F) and spray a muffin tin.",
+            "Whisk the eggs and egg whites, then stir in the spinach, pepper strips, parmesan and marinara.",
+            "Pour into the tin and bake about 22 minutes, until set. Makes {{bake}} per serving.",
+            "Cool, then eat a pear alongside."
+          ],
+          "notes": [
+            "Spinach goes in straight from frozen. Squeeze out extra water if it pools."
+          ]
+        },
+        {
+          "id": "A-m1",
+          "slot": "main",
+          "cuisine": "italian",
+          "name": "Tuscan Chicken & Lentil Pasta",
+          "summary": "Chicken thighs, lentils and diced tomatoes cooked in the Instant Pot, over whole-wheat rotini with spinach.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Add a splash of water when reheating.",
+          "components": [
+            {
+              "id": "chicken",
+              "name": "Tuscan chicken & lentils",
+              "role": "protein",
+              "base": 215,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "chicken-thigh": 450,
+                "lentils": 300,
+                "diced-tomatoes": 796,
+                "frozen-spinach": 150
+              }
+            },
+            {
+              "id": "pasta",
+              "name": "Whole-wheat rotini, cooked",
+              "role": "carb",
+              "base": 150,
+              "yield": 2.3,
+              "ing": {
+                "ww-pasta": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: chicken thighs, drained lentils, tomatoes and frozen spinach for {{chicken}}. High pressure 10 minutes.",
+            "Shred the chicken in the sauce.",
+            "Pasta: cooked together with the other main (see the prep tab).",
+            "Each container: pasta and sauce."
+          ],
+          "notes": [
+            "Season with Italian herbs if you like."
+          ]
+        },
+        {
+          "id": "A-m2",
+          "slot": "main",
+          "cuisine": "italian",
+          "name": "Beef & Marinara Pasta Bake Bowl",
+          "summary": "Lean ground beef simmered in marinara with frozen broccoli over the same rotini.",
+          "freezer": "good",
+          "freezeTip": "Freezes for up to 2 months. Pasta softens slightly; add a splash of water when reheating.",
+          "components": [
+            {
+              "id": "beef",
+              "name": "Beef marinara",
+              "role": "protein",
+              "base": 195,
+              "yield": 0.78,
+              "batchStep": 0.5,
+              "ing": {
+                "lean-ground-beef": 450,
+                "marinara": 660
+              }
+            },
+            {
+              "id": "pasta",
+              "name": "Whole-wheat rotini, cooked",
+              "role": "carb",
+              "base": 150,
+              "yield": 2.3,
+              "ing": {
+                "ww-pasta": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Broccoli (straight in)",
+              "role": "veg",
+              "base": 120,
+              "yield": 1,
+              "ing": {
+                "frozen-broccoli": 100
+              }
+            },
+            {
+              "id": "parm",
+              "name": "Parmesan",
+              "role": "fixed",
+              "base": 10,
+              "yield": 1,
+              "side": true,
+              "ing": {
+                "parmesan": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: sauté the beef, then stir in the marinara for {{beef}}. High pressure 5 minutes.",
+            "Pasta: cooked together with the other main (see the prep tab).",
+            "Each container: pasta, beef sauce and frozen broccoli straight from the bag. Sprinkle parmesan on when you eat."
+          ],
+          "notes": []
+        },
+        {
+          "id": "A-s",
+          "slot": "snack",
+          "cuisine": "american",
+          "name": "Cottage Cheese & Clementines",
+          "summary": "Cottage cheese with pumpkin seeds and a clementine alongside. Nothing to cook.",
+          "freezer": "no",
+          "freezeTip": "Dairy and fruit do not freeze well. Keep in the fridge and eat within 5 days.",
+          "components": [
+            {
+              "id": "cc",
+              "name": "Cottage cheese",
+              "role": "protein",
+              "base": 150,
+              "yield": 1,
+              "ing": {
+                "cottage-cheese": 100
+              }
+            },
+            {
+              "id": "seeds",
+              "name": "Pumpkin seeds",
+              "role": "fixed",
+              "base": 10,
+              "yield": 1,
+              "ing": {
+                "pepitas": 100
+              }
+            },
+            {
+              "id": "clem",
+              "name": "Clementines",
+              "role": "carb",
+              "base": 150,
+              "yield": 1,
+              "side": true,
+              "piece": 74,
+              "pieceName": "clementine",
+              "maxScale": 1.4,
+              "ing": {
+                "clementine": 100
+              }
+            }
+          ],
+          "steps": [
+            "Spoon the cottage cheese into small containers.",
+            "Add the seeds when you eat, with a clementine alongside."
+          ],
+          "notes": []
+        }
+      ],
+      "prep": [
+        {
+          "name": "One prep session",
+          "when": "Any time",
+          "steps": [
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Heat the oven and spray the muffin tin."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Whisk the egg muffin mix: {{A-b.bake}}. Pour into the tin and bake."
+            },
+            {
+              "min": 22,
+              "how": "rest",
+              "text": "Rest while the muffins bake."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Instant Pot: chicken thighs, lentils, tomatoes and spinach for {{A-m1.chicken}}. High pressure 10 minutes."
+            },
+            {
+              "min": 18,
+              "how": "rest",
+              "text": "Rest while it comes up to pressure and cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Shred the chicken in the sauce."
+            },
+            {
+              "min": 5,
+              "how": "sit",
+              "text": "Instant Pot: beef and marinara for {{A-m2.beef}}. High pressure 5 minutes."
+            },
+            {
+              "min": 12,
+              "how": "rest",
+              "text": "Rest."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Boil the pasta for both mains: {{A-m1.pasta+A-m2.pasta}}. Drain, toss with a little olive oil and cool on a tray."
+            },
+            {
+              "min": 14,
+              "how": "sit",
+              "text": "At the table with the scale: build each container from the portion card. Broccoli goes in straight from the bag."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Snack cups for the first {{keepDays}} days."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Label: days 1–{{fridgeDays}} fridge, the rest freezer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Mexican, Least Effort",
+      "cuisines": [
+        "mexican"
+      ],
+      "blurb": "Rotisserie chicken black bean bowls and a turkey taco bowl over one pot of brown rice. Breakfast and snack are no-cook.",
+      "effort": {
+        "activeMin": 38,
+        "standingMin": 3,
+        "span": "about 1 hour",
+        "level": 1
+      },
+      "appliances": [
+        "Instant Pot"
+      ],
+      "meals": {
+        "breakfast": "B-b",
+        "mains": [
+          "B-m1",
+          "B-m2"
+        ],
+        "snack": "B-s"
+      },
+      "pantry": [
+        "Salt & pepper",
+        "Chili powder & cumin"
+      ],
+      "recipes": [
+        {
+          "id": "B-b",
+          "slot": "breakfast",
+          "cuisine": "american",
+          "name": "Berry Chia Pudding with Greek Yogurt",
+          "summary": "Chia and oats soaked in milk with berries, topped with Greek yogurt. Nothing to cook.",
+          "freezer": "good",
+          "freezeTip": "Freezes for up to 2 months in jars without the yogurt. Thaw overnight in the fridge and stir.",
+          "components": [
+            {
+              "id": "oats",
+              "name": "Berry chia oats",
+              "role": "carb",
+              "base": 160,
+              "yield": 1,
+              "batchStep": 0.5,
+              "ing": {
+                "rolled-oats": 200,
+                "milk": 500,
+                "frozen-berries": 300,
+                "chia": 60
+              }
+            },
+            {
+              "id": "yog",
+              "name": "Greek yogurt",
+              "role": "protein",
+              "base": 150,
+              "yield": 1,
+              "ing": {
+                "greek-yogurt": 100
+              }
+            },
+            {
+              "id": "clem",
+              "name": "Clementines",
+              "role": "carb",
+              "base": 150,
+              "yield": 1,
+              "side": true,
+              "piece": 74,
+              "pieceName": "clementine",
+              "maxScale": 1.4,
+              "ing": {
+                "clementine": 100
+              }
+            }
+          ],
+          "steps": [
+            "Stir the oats, milk, chia and berries together.",
+            "Spoon into jars and leave in the fridge overnight.",
+            "Add the yogurt on top and eat the clementine alongside."
+          ],
+          "notes": [
+            "Frozen berries turn the jar purple. That is normal."
+          ]
+        },
+        {
+          "id": "B-m1",
+          "slot": "main",
+          "cuisine": "mexican",
+          "name": "Salsa Chicken & Black Bean Rice Bowl",
+          "summary": "Pulled rotisserie chicken over brown rice with black beans, corn and salsa.",
+          "freezer": "good",
+          "freezeTip": "Freezes for up to 2 months. Add a splash of water when reheating.",
+          "components": [
+            {
+              "id": "chicken",
+              "name": "Rotisserie chicken, pulled",
+              "role": "protein",
+              "base": 85,
+              "yield": 1,
+              "ing": {
+                "rotisserie-chicken": 100
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            },
+            {
+              "id": "beans",
+              "name": "Black beans",
+              "role": "fixed",
+              "base": 80,
+              "yield": 1,
+              "ing": {
+                "black-beans": 100
+              }
+            },
+            {
+              "id": "corn",
+              "name": "Frozen corn (straight in)",
+              "role": "veg",
+              "base": 60,
+              "yield": 1,
+              "ing": {
+                "frozen-corn": 100
+              }
+            },
+            {
+              "id": "salsa",
+              "name": "Salsa",
+              "role": "fixed",
+              "base": 50,
+              "yield": 1,
+              "ing": {
+                "salsa": 100
+              }
+            },
+            {
+              "id": "cheese",
+              "name": "Shredded cheddar",
+              "role": "fixed",
+              "base": 12,
+              "yield": 1,
+              "side": true,
+              "ing": {
+                "cheddar": 100
+              }
+            }
+          ],
+          "steps": [
+            "Pull the chicken off the bones with your hands or two forks.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice, chicken, drained black beans, corn straight from the bag and salsa.",
+            "Sprinkle the cheddar on when you eat."
+          ],
+          "notes": [
+            "Rotisserie chicken is about 450 g of meat per bird."
+          ]
+        },
+        {
+          "id": "B-m2",
+          "slot": "main",
+          "cuisine": "mexican",
+          "name": "Turkey Taco Rice Bowl",
+          "summary": "Ground turkey, kidney beans and salsa in the Instant Pot, over the same rice with pepper strips.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. The filling reheats like new.",
+          "components": [
+            {
+              "id": "taco",
+              "name": "Turkey taco filling",
+              "role": "protein",
+              "base": 260,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "ground-turkey": 450,
+                "kidney-beans": 300,
+                "salsa": 650
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Pepper & onion strips (straight in)",
+              "role": "veg",
+              "base": 100,
+              "yield": 1,
+              "ing": {
+                "pepper-onion-strips": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: sauté the turkey, then add drained kidney beans and salsa for {{taco}}. High pressure 6 minutes.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice, filling and pepper strips straight from the bag."
+          ],
+          "notes": [
+            "Add chili powder and cumin for more spice."
+          ]
+        },
+        {
+          "id": "B-s",
+          "slot": "snack",
+          "cuisine": "mexican",
+          "name": "Greek Yogurt, Pineapple & Pumpkin Seeds",
+          "summary": "Greek yogurt with pineapple tidbits and a sprinkle of pumpkin seeds. Nothing to cook.",
+          "freezer": "no",
+          "freezeTip": "Yogurt does not freeze well. Keep in the fridge and eat within 5 days.",
+          "components": [
+            {
+              "id": "yog",
+              "name": "Greek yogurt",
+              "role": "protein",
+              "base": 150,
+              "yield": 1,
+              "ing": {
+                "greek-yogurt": 100
+              }
+            },
+            {
+              "id": "pine",
+              "name": "Pineapple tidbits",
+              "role": "carb",
+              "base": 100,
+              "yield": 1,
+              "side": true,
+              "maxScale": 1.4,
+              "ing": {
+                "pineapple": 100
+              }
+            },
+            {
+              "id": "seeds",
+              "name": "Pumpkin seeds",
+              "role": "fixed",
+              "base": 10,
+              "yield": 1,
+              "ing": {
+                "pepitas": 100
+              }
+            }
+          ],
+          "steps": [
+            "Spoon the yogurt into small containers.",
+            "Add pineapple and seeds when you eat."
+          ],
+          "notes": []
+        }
+      ],
+      "prep": [
+        {
+          "name": "One short session",
+          "when": "Any time",
+          "steps": [
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Chia pudding: {{B-b.oats}}. Stir in jars."
+            },
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Rice for both mains: {{B-m1.rice+B-m2.rice}}. Rinse, add water, Instant Pot, high pressure 22 minutes."
+            },
+            {
+              "min": 25,
+              "how": "rest",
+              "text": "Rest while the rice cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Fluff the rice and spread on a tray to cool."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Wait for the Instant Pot, then sauté the turkey and add beans and salsa for {{B-m2.taco}}. High pressure 6 minutes."
+            },
+            {
+              "min": 14,
+              "how": "rest",
+              "text": "Rest while it cooks."
+            },
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Pull the rotisserie chicken apart."
+            },
+            {
+              "min": 14,
+              "how": "sit",
+              "text": "At the table with the scale: build each container from the portion card. Corn and pepper strips go in straight from the bag."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Snack cups for the first {{keepDays}} days."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Label: days 1–{{fridgeDays}} fridge, the rest freezer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Korean BBQ Bowls",
+      "cuisines": [
+        "korean"
+      ],
+      "blurb": "Bulgogi beef and Korean BBQ chicken bowls over one pot of brown rice, with egg and cheddar wraps for breakfast.",
+      "effort": {
+        "activeMin": 58,
+        "standingMin": 6,
+        "span": "about 2 hours, mostly waiting",
+        "level": 2
+      },
+      "appliances": [
+        "Instant Pot",
+        "Oven"
+      ],
+      "meals": {
+        "breakfast": "C-b",
+        "mains": [
+          "C-m1",
+          "C-m2"
+        ],
+        "snack": "C-s"
+      },
+      "pantry": [
+        "Salt & pepper",
+        "Cooking spray"
+      ],
+      "recipes": [
+        {
+          "id": "C-b",
+          "slot": "breakfast",
+          "cuisine": "american",
+          "name": "Egg & Cheddar Breakfast Wraps",
+          "summary": "Scrambled-style egg bake with spinach and cheddar wrapped in a whole-wheat tortilla.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Wrap each in foil; microwave from frozen for 2 minutes.",
+          "components": [
+            {
+              "id": "bake",
+              "name": "Egg & spinach bake",
+              "role": "protein",
+              "base": 130,
+              "yield": 0.9,
+              "batchStep": 0.5,
+              "ing": {
+                "eggs": 500,
+                "egg-whites": 500,
+                "frozen-spinach": 200,
+                "cheddar": 80
+              }
+            },
+            {
+              "id": "tort",
+              "name": "Whole-wheat tortilla",
+              "role": "carb",
+              "base": 42,
+              "yield": 1,
+              "piece": 42,
+              "pieceName": "tortilla",
+              "maxScale": 1.5,
+              "ing": {
+                "ww-tortilla": 100
+              }
+            }
+          ],
+          "steps": [
+            "Heat the oven to 180°C (350°F). Whisk the eggs, egg whites, spinach and cheddar.",
+            "Pour into a lined sheet pan and bake about 20 minutes. Cut into squares: {{bake}} per serving.",
+            "Roll each square in a tortilla and wrap in foil."
+          ],
+          "notes": [
+            "Spinach goes in straight from frozen."
+          ]
+        },
+        {
+          "id": "C-m1",
+          "slot": "main",
+          "cuisine": "korean",
+          "name": "Bulgogi Beef & Broccoli Rice Bowl",
+          "summary": "Lean ground beef in bulgogi sauce over brown rice with frozen broccoli, kimchi on the side.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Reheat with a splash of water.",
+          "components": [
+            {
+              "id": "beef",
+              "name": "Bulgogi beef",
+              "role": "protein",
+              "base": 130,
+              "yield": 0.78,
+              "batchStep": 0.5,
+              "ing": {
+                "lean-ground-beef": 450,
+                "korean-bbq-sauce": 160
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Broccoli (straight in)",
+              "role": "veg",
+              "base": 130,
+              "yield": 1,
+              "ing": {
+                "frozen-broccoli": 100
+              }
+            },
+            {
+              "id": "kimchi",
+              "name": "Kimchi",
+              "role": "fixed",
+              "base": 40,
+              "yield": 1,
+              "side": true,
+              "ing": {
+                "kimchi": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot sauté: brown the beef, then stir in the bulgogi sauce for {{beef}}.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice, beef and frozen broccoli straight from the bag. Add kimchi when you eat."
+          ],
+          "notes": []
+        },
+        {
+          "id": "C-m2",
+          "slot": "main",
+          "cuisine": "korean",
+          "name": "Korean BBQ Chicken & Edamame Bowl",
+          "summary": "Chicken thighs cooked in Korean BBQ sauce with edamame and stir-fry vegetables over the same rice.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Reheat with a splash of water.",
+          "components": [
+            {
+              "id": "chicken",
+              "name": "Korean BBQ chicken",
+              "role": "protein",
+              "base": 125,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "chicken-thigh": 450,
+                "korean-bbq-sauce": 160
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            },
+            {
+              "id": "edamame",
+              "name": "Shelled edamame",
+              "role": "fixed",
+              "base": 60,
+              "yield": 1,
+              "ing": {
+                "edamame": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Stir-fry vegetables (straight in)",
+              "role": "veg",
+              "base": 130,
+              "yield": 1,
+              "ing": {
+                "stir-fry-veg": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: chicken thighs and Korean BBQ sauce for {{chicken}}. High pressure 10 minutes.",
+            "Shred the chicken in the sauce.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice, chicken, thawed edamame and stir-fry vegetables straight from the bag."
+          ],
+          "notes": []
+        },
+        {
+          "id": "C-s",
+          "slot": "snack",
+          "cuisine": "korean",
+          "name": "Edamame & Clementines",
+          "summary": "Salted shelled edamame with a clementine. Nothing to cook.",
+          "freezer": "no",
+          "freezeTip": "Keep in the fridge and eat within 5 days.",
+          "components": [
+            {
+              "id": "edamame",
+              "name": "Shelled edamame",
+              "role": "protein",
+              "base": 110,
+              "yield": 1,
+              "ing": {
+                "edamame": 100
+              }
+            },
+            {
+              "id": "clem",
+              "name": "Clementines",
+              "role": "carb",
+              "base": 150,
+              "yield": 1,
+              "side": true,
+              "piece": 74,
+              "pieceName": "clementine",
+              "maxScale": 1.4,
+              "ing": {
+                "clementine": 100
+              }
+            }
+          ],
+          "steps": [
+            "Thaw the edamame in small containers.",
+            "Eat a clementine alongside."
+          ],
+          "notes": []
+        }
+      ],
+      "prep": [
+        {
+          "name": "One prep session",
+          "when": "Any time",
+          "steps": [
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Heat the oven, line a sheet pan, whisk and pour the egg mix: {{C-b.bake}}. Bake."
+            },
+            {
+              "min": 20,
+              "how": "rest",
+              "text": "Rest while the eggs bake."
+            },
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Rice for both mains: {{C-m1.rice+C-m2.rice}}. Rinse, add water, Instant Pot, high pressure 22 minutes."
+            },
+            {
+              "min": 25,
+              "how": "rest",
+              "text": "Rest while the rice cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Fluff the rice and spread on a tray to cool. Cut the eggs and roll wraps."
+            },
+            {
+              "min": 5,
+              "how": "stand",
+              "text": "Instant Pot sauté: brown the beef, then add the sauce for {{C-m1.beef}}."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Chicken thighs and sauce for {{C-m2.chicken}}. High pressure 10 minutes."
+            },
+            {
+              "min": 14,
+              "how": "rest",
+              "text": "Rest while it cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Shred the chicken."
+            },
+            {
+              "min": 14,
+              "how": "sit",
+              "text": "At the table with the scale: build each container from the portion card. Frozen vegetables go in straight from the bag."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Label: days 1–{{fridgeDays}} fridge, the rest freezer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
