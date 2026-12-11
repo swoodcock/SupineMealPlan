@@ -1,0 +1,955 @@
+{
+  "id": "2026-12-11",
+  "label": "Week of December 11, 2026",
+  "days": 7,
+  "fridgeDays": 4,
+  "intro": "Three options this week: Indian tikka bowls, a Japanese teriyaki plan with the least effort, and Greek-style quinoa bowls. Each one is a breakfast, two mains that swap between lunch and dinner, and a snack, all made in one prep day.",
+  "plans": [
+    {
+      "id": "A",
+      "name": "Indian Tikka Night",
+      "cuisines": [
+        "indian"
+      ],
+      "blurb": "Tikka chicken with lentils and a chickpea chicken curry over one pot of brown rice, with curried egg muffins for breakfast.",
+      "effort": {
+        "activeMin": 62,
+        "standingMin": 4,
+        "span": "about 2 hours, mostly waiting",
+        "level": 2
+      },
+      "appliances": [
+        "Instant Pot",
+        "Oven"
+      ],
+      "meals": {
+        "breakfast": "A-b",
+        "mains": [
+          "A-m1",
+          "A-m2"
+        ],
+        "snack": "A-s"
+      },
+      "pantry": [
+        "Salt & pepper",
+        "Curry powder",
+        "Cooking spray"
+      ],
+      "recipes": [
+        {
+          "id": "A-b",
+          "slot": "breakfast",
+          "cuisine": "indian",
+          "name": "Curried Egg Muffins + Pear",
+          "summary": "Oven egg muffins with spinach, pepper strips and cheddar, a pinch of curry powder. Eat a pear alongside.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Wrap each in foil; microwave from frozen for 2 minutes.",
+          "components": [
+            {
+              "id": "bake",
+              "name": "Curried egg muffins",
+              "role": "protein",
+              "base": 125,
+              "yield": 0.9,
+              "batchStep": 0.5,
+              "ing": {
+                "eggs": 500,
+                "egg-whites": 500,
+                "frozen-spinach": 300,
+                "pepper-onion-strips": 200,
+                "cheddar": 60
+              }
+            },
+            {
+              "id": "pear",
+              "name": "Pear",
+              "role": "carb",
+              "base": 178,
+              "yield": 1,
+              "side": true,
+              "piece": 178,
+              "pieceName": "pear",
+              "maxScale": 1.4,
+              "ing": {
+                "pear": 100
+              }
+            }
+          ],
+          "steps": [
+            "Heat the oven to 180°C (350°F) and spray a muffin tin.",
+            "Whisk the eggs and egg whites with a teaspoon of curry powder, then stir in the spinach, pepper strips and cheddar.",
+            "Pour into the tin and bake about 22 minutes, until set. Makes {{bake}} per serving.",
+            "Cool, then eat a pear alongside."
+          ],
+          "notes": [
+            "Spinach goes in straight from frozen. Squeeze out extra water if it pools."
+          ]
+        },
+        {
+          "id": "A-m1",
+          "slot": "main",
+          "cuisine": "indian",
+          "name": "Chicken Tikka & Lentil Rice Bowl",
+          "summary": "Chicken thighs, lentils and tikka masala sauce cooked in the Instant Pot, over brown rice with spinach.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Add a splash of water when reheating.",
+          "components": [
+            {
+              "id": "chicken",
+              "name": "Tikka chicken & lentils",
+              "role": "protein",
+              "base": 215,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "chicken-thigh": 450,
+                "lentils": 300,
+                "tikka-sauce": 375,
+                "frozen-spinach": 150
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: chicken thighs, drained lentils, tikka sauce, a splash of water and frozen spinach for {{chicken}}. High pressure 10 minutes.",
+            "Shred the chicken in the sauce.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice and curry."
+          ],
+          "notes": [
+            "Pick a medium sauce."
+          ]
+        },
+        {
+          "id": "A-m2",
+          "slot": "main",
+          "cuisine": "indian",
+          "name": "Chickpea & Chicken Curry Bowl",
+          "summary": "Chicken breast and chickpeas simmered in tikka sauce, over the same rice with frozen broccoli.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Reheat with a splash of water.",
+          "components": [
+            {
+              "id": "curry",
+              "name": "Chickpea chicken curry",
+              "role": "protein",
+              "base": 230,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "chicken-breast": 450,
+                "chickpeas": 300,
+                "tikka-sauce": 375
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Broccoli (straight in)",
+              "role": "veg",
+              "base": 120,
+              "yield": 1,
+              "ing": {
+                "frozen-broccoli": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: chicken breast, drained chickpeas and tikka sauce for {{curry}}. High pressure 8 minutes.",
+            "Shred the chicken in the sauce.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice, curry and frozen broccoli straight from the bag."
+          ],
+          "notes": []
+        },
+        {
+          "id": "A-s",
+          "slot": "snack",
+          "cuisine": "american",
+          "name": "Yogurt, Pear & Pumpkin Seeds",
+          "summary": "Greek yogurt with pumpkin seeds and a pear alongside. Nothing to cook.",
+          "freezer": "no",
+          "freezeTip": "Dairy and fruit do not freeze well. Keep in the fridge and eat within 5 days.",
+          "components": [
+            {
+              "id": "yog",
+              "name": "Greek yogurt",
+              "role": "protein",
+              "base": 150,
+              "yield": 1,
+              "ing": {
+                "greek-yogurt": 100
+              }
+            },
+            {
+              "id": "seeds",
+              "name": "Pumpkin seeds",
+              "role": "fixed",
+              "base": 10,
+              "yield": 1,
+              "ing": {
+                "pepitas": 100
+              }
+            },
+            {
+              "id": "pear",
+              "name": "Pear",
+              "role": "carb",
+              "base": 178,
+              "yield": 1,
+              "side": true,
+              "piece": 178,
+              "pieceName": "pear",
+              "maxScale": 1.4,
+              "ing": {
+                "pear": 100
+              }
+            }
+          ],
+          "steps": [
+            "Spoon the yogurt into small containers.",
+            "Add the seeds when you eat, with a pear alongside."
+          ],
+          "notes": []
+        }
+      ],
+      "prep": [
+        {
+          "name": "One prep session",
+          "when": "Any time",
+          "steps": [
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Heat the oven and spray the muffin tin."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Whisk the egg muffin mix: {{A-b.bake}}. Pour into the tin and bake."
+            },
+            {
+              "min": 22,
+              "how": "rest",
+              "text": "Rest while the muffins bake."
+            },
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Rice for both mains: {{A-m1.rice+A-m2.rice}}. Rinse, add water, Instant Pot, high pressure 22 minutes."
+            },
+            {
+              "min": 25,
+              "how": "rest",
+              "text": "Rest while the rice cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Fluff the rice and spread on a tray to cool."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Instant Pot: chicken thighs, lentils, tikka sauce and spinach for {{A-m1.chicken}}. High pressure 10 minutes."
+            },
+            {
+              "min": 18,
+              "how": "rest",
+              "text": "Rest while it comes up to pressure and cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Shred the chicken in the sauce."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Instant Pot: chicken breast, chickpeas and tikka sauce for {{A-m2.curry}}. High pressure 8 minutes."
+            },
+            {
+              "min": 14,
+              "how": "rest",
+              "text": "Rest."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Shred the chicken."
+            },
+            {
+              "min": 14,
+              "how": "sit",
+              "text": "At the table with the scale: build each container from the portion card. Broccoli goes in straight from the bag."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Snack cups for the first {{keepDays}} days."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Label: days 1–{{fridgeDays}} fridge, the rest freezer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Japanese Teriyaki, Light Day",
+      "cuisines": [
+        "japanese"
+      ],
+      "blurb": "Teriyaki rotisserie chicken and teriyaki turkey with edamame over one pot of brown rice. Breakfast and snack are no-cook.",
+      "effort": {
+        "activeMin": 40,
+        "standingMin": 3,
+        "span": "about 1 hour",
+        "level": 1
+      },
+      "appliances": [
+        "Instant Pot"
+      ],
+      "meals": {
+        "breakfast": "B-b",
+        "mains": [
+          "B-m1",
+          "B-m2"
+        ],
+        "snack": "B-s"
+      },
+      "pantry": [
+        "Salt & pepper"
+      ],
+      "recipes": [
+        {
+          "id": "B-b",
+          "slot": "breakfast",
+          "cuisine": "american",
+          "name": "Berry Oat Jars with Greek Yogurt",
+          "summary": "Oats and chia soaked in milk with berries, topped with Greek yogurt and a clementine. Nothing to cook.",
+          "freezer": "good",
+          "freezeTip": "Freezes for up to 2 months in jars without the yogurt. Thaw overnight in the fridge and stir.",
+          "components": [
+            {
+              "id": "oats",
+              "name": "Berry chia oats",
+              "role": "carb",
+              "base": 160,
+              "yield": 1,
+              "batchStep": 0.5,
+              "ing": {
+                "rolled-oats": 200,
+                "milk": 500,
+                "frozen-berries": 300,
+                "chia": 60
+              }
+            },
+            {
+              "id": "yog",
+              "name": "Greek yogurt",
+              "role": "protein",
+              "base": 150,
+              "yield": 1,
+              "ing": {
+                "greek-yogurt": 100
+              }
+            },
+            {
+              "id": "clem",
+              "name": "Clementines",
+              "role": "carb",
+              "base": 150,
+              "yield": 1,
+              "side": true,
+              "piece": 74,
+              "pieceName": "clementine",
+              "maxScale": 1.4,
+              "ing": {
+                "clementine": 100
+              }
+            }
+          ],
+          "steps": [
+            "Stir the oats, milk, chia and berries together.",
+            "Spoon into jars and leave in the fridge overnight.",
+            "Add the yogurt on top and eat the clementine alongside."
+          ],
+          "notes": [
+            "Frozen berries turn the jar purple. That is normal."
+          ]
+        },
+        {
+          "id": "B-m1",
+          "slot": "main",
+          "cuisine": "japanese",
+          "name": "Teriyaki Chicken & Edamame Rice Bowl",
+          "summary": "Pulled rotisserie chicken tossed in teriyaki over brown rice with edamame and stir-fry vegetables.",
+          "freezer": "good",
+          "freezeTip": "Freezes for up to 2 months. Add a splash of water when reheating.",
+          "components": [
+            {
+              "id": "chicken",
+              "name": "Rotisserie chicken, pulled",
+              "role": "protein",
+              "base": 60,
+              "yield": 1,
+              "ing": {
+                "rotisserie-chicken": 100
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            },
+            {
+              "id": "edamame",
+              "name": "Shelled edamame",
+              "role": "fixed",
+              "base": 45,
+              "yield": 1,
+              "ing": {
+                "edamame": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Stir-fry vegetables (straight in)",
+              "role": "veg",
+              "base": 120,
+              "yield": 1,
+              "ing": {
+                "stir-fry-veg": 100
+              }
+            },
+            {
+              "id": "sauce",
+              "name": "Teriyaki sauce",
+              "role": "fixed",
+              "base": 25,
+              "yield": 1,
+              "ing": {
+                "teriyaki": 100
+              }
+            }
+          ],
+          "steps": [
+            "Pull the chicken off the bones with your hands or two forks.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice, chicken, edamame and stir-fry vegetables straight from the bag.",
+            "Drizzle the teriyaki sauce over the top."
+          ],
+          "notes": [
+            "Rotisserie chicken is about 450 g of meat per bird."
+          ]
+        },
+        {
+          "id": "B-m2",
+          "slot": "main",
+          "cuisine": "japanese",
+          "name": "Teriyaki Turkey & Veg Rice Bowl",
+          "summary": "Ground turkey in teriyaki sauce over the same rice with broccoli and edamame.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. The filling reheats like new.",
+          "components": [
+            {
+              "id": "turkey",
+              "name": "Teriyaki turkey",
+              "role": "protein",
+              "base": 90,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "ground-turkey": 450,
+                "teriyaki": 160
+              }
+            },
+            {
+              "id": "rice",
+              "name": "Brown rice, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.6,
+              "ing": {
+                "brown-rice": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Broccoli (straight in)",
+              "role": "veg",
+              "base": 130,
+              "yield": 1,
+              "ing": {
+                "frozen-broccoli": 100
+              }
+            },
+            {
+              "id": "edamame",
+              "name": "Shelled edamame",
+              "role": "fixed",
+              "base": 50,
+              "yield": 1,
+              "ing": {
+                "edamame": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot sauté: brown the turkey, then stir in the teriyaki sauce for {{turkey}}.",
+            "Rice: cooked together with the other main (see the prep tab).",
+            "Each container: rice, turkey, edamame and frozen broccoli straight from the bag."
+          ],
+          "notes": []
+        },
+        {
+          "id": "B-s",
+          "slot": "snack",
+          "cuisine": "american",
+          "name": "Cottage Cheese & Pineapple",
+          "summary": "Cottage cheese with pineapple tidbits and pumpkin seeds. Nothing to cook.",
+          "freezer": "no",
+          "freezeTip": "Dairy and fruit do not freeze well. Keep in the fridge and eat within 5 days.",
+          "components": [
+            {
+              "id": "cc",
+              "name": "Cottage cheese",
+              "role": "protein",
+              "base": 100,
+              "yield": 1,
+              "ing": {
+                "cottage-cheese": 100
+              }
+            },
+            {
+              "id": "pine",
+              "name": "Pineapple tidbits",
+              "role": "carb",
+              "base": 100,
+              "yield": 1,
+              "side": true,
+              "maxScale": 1.4,
+              "ing": {
+                "pineapple": 100
+              }
+            },
+            {
+              "id": "seeds",
+              "name": "Pumpkin seeds",
+              "role": "fixed",
+              "base": 10,
+              "yield": 1,
+              "ing": {
+                "pepitas": 100
+              }
+            }
+          ],
+          "steps": [
+            "Spoon the cottage cheese into small containers.",
+            "Add pineapple and seeds when you eat."
+          ],
+          "notes": []
+        }
+      ],
+      "prep": [
+        {
+          "name": "One short session",
+          "when": "Any time",
+          "steps": [
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Berry oat jars: {{B-b.oats}}. Stir in jars."
+            },
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Rice for both mains: {{B-m1.rice+B-m2.rice}}. Rinse, add water, Instant Pot, high pressure 22 minutes."
+            },
+            {
+              "min": 25,
+              "how": "rest",
+              "text": "Rest while the rice cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Fluff the rice and spread on a tray to cool."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Wait for the Instant Pot, then sauté the turkey and add teriyaki for {{B-m2.turkey}}."
+            },
+            {
+              "min": 12,
+              "how": "rest",
+              "text": "Rest while it cooks."
+            },
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Pull the rotisserie chicken apart."
+            },
+            {
+              "min": 14,
+              "how": "sit",
+              "text": "At the table with the scale: build each container from the portion card. Edamame, broccoli and stir-fry veg go in straight from the bag."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Snack cups for the first {{keepDays}} days."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Label: days 1–{{fridgeDays}} fridge, the rest freezer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Greek-Style Quinoa Bowls",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "blurb": "Lemony Greek chicken with chickpeas and turkey tomato stew over one pot of quinoa, with feta and spinach egg wraps for breakfast.",
+      "effort": {
+        "activeMin": 58,
+        "standingMin": 6,
+        "span": "about 2 hours, mostly waiting",
+        "level": 2
+      },
+      "appliances": [
+        "Instant Pot",
+        "Oven"
+      ],
+      "meals": {
+        "breakfast": "C-b",
+        "mains": [
+          "C-m1",
+          "C-m2"
+        ],
+        "snack": "C-s"
+      },
+      "pantry": [
+        "Salt & pepper",
+        "Dried oregano",
+        "Cooking spray"
+      ],
+      "recipes": [
+        {
+          "id": "C-b",
+          "slot": "breakfast",
+          "cuisine": "mediterranean",
+          "name": "Feta & Spinach Egg Wraps",
+          "summary": "Sheet-pan egg bake with spinach and feta wrapped in a whole-wheat tortilla.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Wrap each in foil; microwave from frozen for 2 minutes.",
+          "components": [
+            {
+              "id": "bake",
+              "name": "Egg, spinach & feta bake",
+              "role": "protein",
+              "base": 100,
+              "yield": 0.9,
+              "batchStep": 0.5,
+              "ing": {
+                "eggs": 500,
+                "egg-whites": 500,
+                "frozen-spinach": 200,
+                "feta": 80
+              }
+            },
+            {
+              "id": "tort",
+              "name": "Whole-wheat tortilla",
+              "role": "carb",
+              "base": 42,
+              "yield": 1,
+              "piece": 42,
+              "pieceName": "tortilla",
+              "maxScale": 1.5,
+              "ing": {
+                "ww-tortilla": 100
+              }
+            }
+          ],
+          "steps": [
+            "Heat the oven to 180°C (350°F). Whisk the eggs, egg whites, spinach and feta.",
+            "Pour into a lined sheet pan and bake about 20 minutes. Cut into squares: {{bake}} per serving.",
+            "Roll each square in a tortilla and wrap in foil."
+          ],
+          "notes": [
+            "Spinach goes in straight from frozen."
+          ]
+        },
+        {
+          "id": "C-m1",
+          "slot": "main",
+          "cuisine": "mediterranean",
+          "name": "Greek Chicken & Chickpea Quinoa Bowl",
+          "summary": "Chicken breast and chickpeas in tomatoes with oregano, over quinoa with spinach. Feta on the side.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Reheat with a splash of water.",
+          "components": [
+            {
+              "id": "chicken",
+              "name": "Greek chicken & chickpeas",
+              "role": "protein",
+              "base": 160,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "chicken-breast": 450,
+                "chickpeas": 300,
+                "diced-tomatoes": 796
+              }
+            },
+            {
+              "id": "quinoa",
+              "name": "Quinoa, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.8,
+              "ing": {
+                "quinoa": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Spinach (straight in)",
+              "role": "veg",
+              "base": 80,
+              "yield": 1,
+              "ing": {
+                "frozen-spinach": 100
+              }
+            },
+            {
+              "id": "feta",
+              "name": "Feta",
+              "role": "fixed",
+              "base": 15,
+              "yield": 1,
+              "side": true,
+              "ing": {
+                "feta": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: chicken breast, drained chickpeas, diced tomatoes and a teaspoon of oregano for {{chicken}}. High pressure 8 minutes.",
+            "Shred the chicken in the sauce.",
+            "Quinoa: cooked together with the other main (see the prep tab).",
+            "Each container: quinoa, chicken and frozen spinach straight from the bag. Sprinkle feta on when you eat."
+          ],
+          "notes": []
+        },
+        {
+          "id": "C-m2",
+          "slot": "main",
+          "cuisine": "mediterranean",
+          "name": "Turkey, Lentil & Tomato Stew Bowl",
+          "summary": "Ground turkey and lentils simmered in tomatoes with oregano, over the same quinoa with stir-fry vegetables.",
+          "freezer": "great",
+          "freezeTip": "Freezes for up to 3 months. Reheat with a splash of water.",
+          "components": [
+            {
+              "id": "stew",
+              "name": "Turkey lentil stew",
+              "role": "protein",
+              "base": 170,
+              "yield": 0.8,
+              "batchStep": 0.5,
+              "ing": {
+                "ground-turkey": 450,
+                "lentils": 300,
+                "diced-tomatoes": 796
+              }
+            },
+            {
+              "id": "quinoa",
+              "name": "Quinoa, cooked",
+              "role": "carb",
+              "base": 130,
+              "yield": 2.8,
+              "ing": {
+                "quinoa": 100
+              }
+            },
+            {
+              "id": "veg",
+              "name": "Stir-fry vegetables (straight in)",
+              "role": "veg",
+              "base": 100,
+              "yield": 1,
+              "ing": {
+                "stir-fry-veg": 100
+              }
+            }
+          ],
+          "steps": [
+            "Instant Pot: sauté the turkey, then add drained lentils, diced tomatoes and a teaspoon of oregano for {{stew}}. High pressure 10 minutes.",
+            "Quinoa: cooked together with the other main (see the prep tab).",
+            "Each container: quinoa, stew and stir-fry vegetables straight from the bag."
+          ],
+          "notes": []
+        },
+        {
+          "id": "C-s",
+          "slot": "snack",
+          "cuisine": "mediterranean",
+          "name": "Hummus & Pepper Cottage Cheese",
+          "summary": "Cottage cheese with a scoop of hummus and a clementine alongside. Nothing to cook.",
+          "freezer": "no",
+          "freezeTip": "Dairy and fruit do not freeze well. Keep in the fridge and eat within 5 days.",
+          "components": [
+            {
+              "id": "cc",
+              "name": "Cottage cheese",
+              "role": "protein",
+              "base": 100,
+              "yield": 1,
+              "ing": {
+                "cottage-cheese": 100
+              }
+            },
+            {
+              "id": "hum",
+              "name": "Hummus",
+              "role": "fixed",
+              "base": 40,
+              "yield": 1,
+              "ing": {
+                "hummus": 100
+              }
+            },
+            {
+              "id": "clem",
+              "name": "Clementines",
+              "role": "carb",
+              "base": 150,
+              "yield": 1,
+              "side": true,
+              "piece": 74,
+              "pieceName": "clementine",
+              "maxScale": 1.4,
+              "ing": {
+                "clementine": 100
+              }
+            }
+          ],
+          "steps": [
+            "Spoon the cottage cheese and hummus into small containers.",
+            "Eat a clementine alongside."
+          ],
+          "notes": []
+        }
+      ],
+      "prep": [
+        {
+          "name": "One prep session",
+          "when": "Any time",
+          "steps": [
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Heat the oven, line a sheet pan, whisk and pour the egg mix: {{C-b.bake}}. Bake."
+            },
+            {
+              "min": 20,
+              "how": "rest",
+              "text": "Rest while the eggs bake."
+            },
+            {
+              "min": 4,
+              "how": "sit",
+              "text": "Quinoa for both mains: {{C-m1.quinoa+C-m2.quinoa}}. Rinse, add water, Instant Pot, high pressure 1 minute with a natural release."
+            },
+            {
+              "min": 15,
+              "how": "rest",
+              "text": "Rest while the quinoa cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Fluff the quinoa and spread on a tray to cool. Cut the eggs and roll wraps."
+            },
+            {
+              "min": 6,
+              "how": "sit",
+              "text": "Instant Pot: chicken, chickpeas and tomatoes for {{C-m1.chicken}}. High pressure 8 minutes."
+            },
+            {
+              "min": 14,
+              "how": "rest",
+              "text": "Rest while it cooks."
+            },
+            {
+              "min": 3,
+              "how": "stand",
+              "text": "Shred the chicken."
+            },
+            {
+              "min": 5,
+              "how": "stand",
+              "text": "Instant Pot sauté: brown the turkey, then add lentils and tomatoes for {{C-m2.stew}}. High pressure 10 minutes."
+            },
+            {
+              "min": 16,
+              "how": "rest",
+              "text": "Rest while it cooks."
+            },
+            {
+              "min": 14,
+              "how": "sit",
+              "text": "At the table with the scale: build each container from the portion card. Frozen vegetables go in straight from the bag."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Snack cups for the first {{keepDays}} days."
+            },
+            {
+              "min": 2,
+              "how": "sit",
+              "text": "Label: days 1–{{fridgeDays}} fridge, the rest freezer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
